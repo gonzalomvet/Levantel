@@ -104,7 +104,7 @@ export const DoseSelector: React.FC<DoseSelectorProps> = ({
         <div className="mt-4 pt-3 border-t border-gray-100 space-y-2.5">
           <div className="flex items-center justify-between text-xs">
             <span className="text-[11px] font-mono text-gray-400 font-bold uppercase">
-              Rango regulable para Aves:
+              Rango regulable para Pollos Broiler:
             </span>
             <span className="font-mono text-xs font-black text-[#FB7E19]">
               {doseBaseMgKg} mg/kg (Límite: {minDose} - {maxDose} mg/kg)

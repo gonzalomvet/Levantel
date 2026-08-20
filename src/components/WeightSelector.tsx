@@ -38,9 +38,9 @@ export const WeightSelector: React.FC<WeightSelectorProps> = ({
       case 'aves':
         return [
           { label: 'Pollito', weight: 0.2 },
-          { label: 'Pollo 3s', weight: 1.2 },
-          { label: 'Pollo Final', weight: 2.5 },
-          { label: 'Pavo', weight: 8.0 },
+          { label: 'Iniciación', weight: 0.8 },
+          { label: 'Crecimiento', weight: 1.5 },
+          { label: 'Engorde/Final', weight: 2.5 },
         ];
       default:
         return [
