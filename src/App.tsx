@@ -87,7 +87,7 @@ export default function App() {
             <DoseSelector
               doseBaseMgKg={doseBaseMgKg}
               onDoseChange={setDoseBaseMgKg}
-              defaultDose={selectedSpecies.defaultDoseBaseMgKg}
+              selectedSpecies={selectedSpecies}
             />
 
           </div>

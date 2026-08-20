@@ -1,9 +1,13 @@
 export interface SpeciesDoseProfile {
   id: string;
   name: string;
-  category: 'Acuicultura' | 'Ganadería' | 'Porcinos' | 'Aves' | 'Otros';
+  category: 'Ganadería' | 'Porcinos' | 'Aves' | 'Otros';
   icon: string;
   defaultDoseBaseMgKg: number; // mg Levamisol Base / kg
+  doseRangeDisplay?: string; // e.g., '30 a 40 mg/kg'
+  doseMinMgKg?: number; // 30 for Aves
+  doseMaxMgKg?: number; // 40 for Aves
+  isDoseModifiable?: boolean; // true only for Aves de corral
   description: string;
   indications: string;
   administrationRoute: string;
@@ -40,12 +44,12 @@ export interface CalculationResult {
   productDosePerKgMg: number; // mg Levantel / kg
   
   // Total dose for the specified weight
-  totalProductDoseG: number; // Total grams of product (e.g., 1.79 g for 20kg at 35mg base/kg)
+  totalProductDoseG: number; // Total grams of product
   totalProductDoseMg: number;
-  totalLevamisoleBaseMg: number; // Total mg active base (e.g., 700 mg)
-  totalLevamisoleBaseG: number; // 0.70 g
-  totalLevamisoleHclMg: number; // Total mg HCl salt (e.g., 824 mg)
-  totalLevamisoleHclG: number; // 0.824 g
+  totalLevamisoleBaseMg: number; // Total mg active base
+  totalLevamisoleBaseG: number;
+  totalLevamisoleHclMg: number; // Total mg HCl salt
+  totalLevamisoleHclG: number;
   
   // Excel matching values
   excelRows: {

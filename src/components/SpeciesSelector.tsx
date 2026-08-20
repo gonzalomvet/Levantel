@@ -93,6 +93,7 @@ export const SpeciesSelector: React.FC<SpeciesSelectorProps> = ({
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {SPECIES_PROFILES.map((specie) => {
           const isSelected = selectedSpecies.id === specie.id;
+          const displayDose = specie.doseRangeDisplay || `${specie.defaultDoseBaseMgKg} mg/kg`;
 
           return (
             <button
@@ -140,7 +141,7 @@ export const SpeciesSelector: React.FC<SpeciesSelectorProps> = ({
                     isSelected ? 'text-[#FB7E19]' : 'text-gray-900'
                   }`}
                 >
-                  {specie.defaultDoseBaseMgKg} mg/kg
+                  {displayDose}
                 </span>
               </div>
             </button>
