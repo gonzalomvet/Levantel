@@ -1,0 +1,6 @@
+{
+  "name": "Calculador de Dosis Veterinaria - Levantel 46%",
+  "description": "Calculadora farmacéutica veterinaria de dosis para Levantel 46% y Levamisol con desglose matemático por especie y biomasa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
